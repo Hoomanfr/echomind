@@ -1,5 +1,9 @@
 Echomind is my personal desktop project, a Go application built with Fyne. It's designed for discovering, streaming, and transcribing audio using `PortAudio`, `FFmpeg`, `Vosk`, and OpenAI's `Whisper`. Additionally, it uses `ChatGPT` to perform actions on the transcribed text.
 
+## Architecture
+
+![Echomind Architecture](docs/echomind_architecture.jpg)
+
 # run the following
 
 open this folder in separated vscode window don't open it under golang directory.

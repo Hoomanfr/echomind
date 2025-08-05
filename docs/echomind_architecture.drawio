@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64; rv:141.0) Gecko/20100101 Firefox/141.0" version="28.0.7">
+  <diagram name="Page-1" id="RLtnnYDYG9LGOGwcF4TG">
+    <mxGraphModel dx="1179" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-1" target="S29YIMV4CfPkwbsYdt7X-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-1" value="Audio device 1" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-2" target="S29YIMV4CfPkwbsYdt7X-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-2" value="Audio device 2" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="190" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-4" target="S29YIMV4CfPkwbsYdt7X-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-4" value="Microphone 1" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="270" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-5" target="S29YIMV4CfPkwbsYdt7X-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-5" value="Microphone 2" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="350" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-11" value="Aggregate Devices" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="80" width="210" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-3" value="BlackHole 2ch" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="S29YIMV4CfPkwbsYdt7X-11">
+          <mxGeometry x="45" y="135" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-16" value="Port Audio" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="590" y="215" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-18" target="S29YIMV4CfPkwbsYdt7X-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-18" target="S29YIMV4CfPkwbsYdt7X-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-18" value="Vosk Speech Text Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="590" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-20" value="Vosk Server" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="590" y="490" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-22" target="S29YIMV4CfPkwbsYdt7X-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="520" />
+              <mxPoint x="540" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="S29YIMV4CfPkwbsYdt7X-22" target="S29YIMV4CfPkwbsYdt7X-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-22" value="Fyne App" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="365" y="480" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="S29YIMV4CfPkwbsYdt7X-24" value="LLM GPT" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="365" y="610" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
